@@ -59,7 +59,7 @@ def ingest_file(
         "-hostname",
         technique_id,
         "-auth",
-        "admin:PortfolioLab2026!",
+        "admin:[REDACTED]",
     ]
     result = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
     ok = result.returncode == 0
